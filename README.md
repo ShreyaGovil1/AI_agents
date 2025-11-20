@@ -1,4 +1,3 @@
-
 # AI Agents Google
 
 A project exploring AI agents and their applications.
@@ -36,3 +35,5 @@ AI_agents_google/
 ├── my_agent/
 ├── tests/
 ```
+
+I added this line via that github mcp server
